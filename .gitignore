@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data files
+data/
+
+# Cascade files
+cascades/
+
+# Ignore specific files
+haarcascade_mcs_nose.xml
+main.py
+README.md
+uv.lock
+pyproject.toml
